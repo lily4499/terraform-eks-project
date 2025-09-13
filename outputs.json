@@ -1,0 +1,55 @@
+{
+  "cluster_endpoint": {
+    "sensitive": false,
+    "type": "string",
+    "value": "https://6737DC07373F3D3FD7A423F687D04A46.gr7.us-east-1.eks.amazonaws.com"
+  },
+  "cluster_name": {
+    "sensitive": false,
+    "type": "string",
+    "value": "eks-demo-eks"
+  },
+  "cluster_oidc_provider_arn": {
+    "sensitive": false,
+    "type": "string",
+    "value": "arn:aws:iam::637423529262:oidc-provider/oidc.eks.us-east-1.amazonaws.com/id/6737DC07373F3D3FD7A423F687D04A46"
+  },
+  "node_group_role_arn": {
+    "sensitive": false,
+    "type": "string",
+    "value": "arn:aws:iam::637423529262:role/default-eks-node-group-20250913202905987100000001"
+  },
+  "private_subnets": {
+    "sensitive": false,
+    "type": [
+      "tuple",
+      [
+        "string",
+        "string"
+      ]
+    ],
+    "value": [
+      "subnet-068abf5ad1631e774",
+      "subnet-0149dfa7f04278648"
+    ]
+  },
+  "public_subnets": {
+    "sensitive": false,
+    "type": [
+      "tuple",
+      [
+        "string",
+        "string"
+      ]
+    ],
+    "value": [
+      "subnet-0d55e2d27ae783ef5",
+      "subnet-0531bded559a0099b"
+    ]
+  },
+  "vpc_id": {
+    "sensitive": false,
+    "type": "string",
+    "value": "vpc-0ec980e5ac928e10e"
+  }
+}
